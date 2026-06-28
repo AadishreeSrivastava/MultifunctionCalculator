@@ -1,0 +1,1 @@
+A sleek calculator app in Java & XML for precise decimal calculations and multi-function operations, with intuitive UI features like real-time display of input digits and operators, enhancing the usability
